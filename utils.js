@@ -12,7 +12,8 @@ export function calculateResults(data) {
     return {
       passed: data.passed || 0,
       failed: data.failed || 0,
-      flaky: data.flaky || 0
+      flaky: data.flaky || 0,
+      runTime: data.runTime || null
     };
   }
 
